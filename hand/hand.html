@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Hand Tracker Pro</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1>🖐️ Hand Tracker Pro</h1>
+
+    <div class="buttons">
+        <button onclick="setMode('draw')">Drawing Mode</button>
+        <button onclick="setMode('mouse')">Mouse Mode</button>
+        <button onclick="setMode('volume')">Volume Mode</button>
+        <button onclick="setMode('gesture')">Gesture Mode</button>
+    </div>
+
+    <video class="input_video"></video>
+    <canvas class="output_canvas" width="640" height="480"></canvas>
+
+    <script src="https://cdn.jsdelivr.net/npm/@mediapipe/hands/hands.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@mediapipe/camera_utils/camera_utils.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@mediapipe/drawing_utils/drawing_utils.js"></script>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
